@@ -1,0 +1,33 @@
+============================================================
+[2026-03-05 10:59:01] NEW LEAD
+------------------------------------------------------------
+full_name:    test atlas
+phone:        +79123456789
+email:        testov123@gmail.com
+country:      Russia
+landing:      atlas.test
+landing_name: atlas
+ip:           159.69.40.73
+user_id:      
+source:       
+description:  
+------------------------------------------------------------
+RAW JSON SENT:
+{
+    "full_name": "test atlas",
+    "country": "Russia",
+    "email": "testov123@gmail.com",
+    "landing": "atlas.test",
+    "phone": "+79123456789",
+    "user_id": "",
+    "ip": "159.69.40.73",
+    "source": "",
+    "landing_name": "atlas",
+    "description": ""
+}
+------------------------------------------------------------
+CRM API RESPONSE:
+HTTP Code: 422
+Body: {"message":"The source field is required.","errors":{"source":["The source field is required."]}}
+============================================================
+
